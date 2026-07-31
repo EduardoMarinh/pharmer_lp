@@ -93,7 +93,7 @@ export function Hero() {
     <section
       ref={root}
       id="home"
-      className="relative flex min-h-[100svh] items-end overflow-hidden pb-20 pt-28 md:items-center md:pb-28 md:pt-32"
+      className="relative flex min-h-[100svh] items-center overflow-hidden pb-24 pt-24 md:pb-28 md:pt-32"
     >
       <div className="absolute inset-0">
         <Image
@@ -137,8 +137,8 @@ export function Hero() {
         />
       </div>
 
-      <div className="relative z-10 mx-auto w-full max-w-6xl px-4 md:px-6">
-        <div className="js-hero-copy max-w-2xl">
+      <div className="relative z-10 mx-auto w-full max-w-6xl px-5 md:px-6">
+        <div className="js-hero-copy max-w-2xl -translate-y-6 sm:-translate-y-4 md:translate-y-0">
           <div className="js-hero-brand flex items-center gap-3">
             <p
               className="font-display text-base font-bold tracking-[0.32em] text-white md:text-lg"
@@ -155,7 +155,7 @@ export function Hero() {
             aria-hidden
           />
           <h1
-            className="js-hero-title font-display mt-5 text-[clamp(2.5rem,7vw,4.75rem)] font-bold leading-[1.02] text-white"
+            className="js-hero-title font-display mt-5 text-[clamp(2.35rem,8vw,4.75rem)] font-bold leading-[1.02] text-white"
             style={{
               textShadow:
                 "0 2px 4px rgba(0,0,0,0.45), 0 12px 40px rgba(0,0,0,0.35)",
@@ -164,26 +164,26 @@ export function Hero() {
             {site.hero.title}
           </h1>
           <p
-            className="js-hero-sub mt-5 max-w-lg text-base font-medium leading-relaxed text-white md:text-xl"
+            className="js-hero-sub mt-4 max-w-lg text-base font-medium leading-relaxed text-white md:mt-5 md:text-xl"
             style={{
               textShadow: "0 2px 16px rgba(0,0,0,0.55)",
             }}
           >
             {site.hero.subtitle}
           </p>
-          <div className="mt-9 flex flex-wrap gap-3">
+          <div className="mt-7 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap">
             <a
               href={wa}
               target="_blank"
               rel="noopener noreferrer"
-              className="js-hero-cta inline-flex min-h-12 items-center justify-center rounded-lg px-7 text-sm font-semibold text-white shadow-lg transition-transform hover:scale-[1.02]"
+              className="js-hero-cta inline-flex min-h-12 w-full items-center justify-center rounded-lg px-6 text-sm font-semibold text-white shadow-lg transition-transform hover:scale-[1.02] sm:w-auto sm:px-7"
               style={{ background: "var(--whatsapp)" }}
             >
               {site.hero.ctaPrimary}
             </a>
             <a
               href="#quem-somos"
-              className="js-hero-cta inline-flex min-h-12 items-center justify-center rounded-lg border-2 border-white bg-white px-7 text-sm font-semibold text-[var(--ink)] shadow-lg transition-colors hover:bg-white/90"
+              className="js-hero-cta inline-flex min-h-12 w-full items-center justify-center rounded-lg border-2 border-white bg-white px-6 text-sm font-semibold text-[var(--ink)] shadow-lg transition-colors hover:bg-white/90 sm:w-auto sm:px-7"
             >
               {site.hero.ctaSecondary}
             </a>
@@ -193,7 +193,7 @@ export function Hero() {
 
       <a
         href="#quem-somos"
-        className="js-hero-scroll absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-white/90"
+        className="js-hero-scroll absolute bottom-5 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-white/90 md:bottom-6"
         aria-label="Rolar para Quem Somos"
       >
         <span className="text-[10px] font-semibold uppercase tracking-[0.25em]">

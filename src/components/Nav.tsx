@@ -31,8 +31,8 @@ export function Nav() {
     <header
       className={`sticky top-0 z-40 transition-[background,box-shadow,backdrop-filter] duration-300 ${
         scrolled || open
-          ? "bg-white/80 shadow-sm backdrop-blur-md"
-          : "bg-transparent"
+          ? "border-b border-black/5 bg-white/95 shadow-sm backdrop-blur-md"
+          : "border-b border-transparent bg-white/92 backdrop-blur-md"
       }`}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 md:px-6">
@@ -52,7 +52,7 @@ export function Nav() {
             <a
               key={item.href}
               href={item.href}
-              className="min-h-11 rounded-lg px-3 py-2 text-sm font-medium text-[var(--brand)] transition-colors hover:bg-[var(--surface-2)]"
+              className="min-h-11 rounded-lg px-3 py-2 text-sm font-semibold text-[var(--ink)] transition-colors hover:bg-[var(--surface-2)] hover:text-[var(--brand)]"
             >
               {item.label}
             </a>
@@ -70,7 +70,7 @@ export function Nav() {
 
         <button
           type="button"
-          className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-[var(--brand)]/20 text-[var(--brand)] lg:hidden"
+          className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-black/10 text-[var(--ink)] lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? "Fechar menu" : "Abrir menu"}
@@ -97,7 +97,7 @@ export function Nav() {
               <a
                 key={item.href}
                 href={item.href}
-                className="flex min-h-11 items-center rounded-lg px-3 text-base font-medium text-[var(--brand)]"
+                className="flex min-h-11 items-center rounded-lg px-3 text-base font-semibold text-[var(--ink)]"
                 onClick={() => setOpen(false)}
               >
                 {item.label}

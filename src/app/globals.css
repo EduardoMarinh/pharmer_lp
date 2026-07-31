@@ -72,6 +72,11 @@ h3,
   background: color-mix(in srgb, var(--brand) 35%, white);
 }
 
+:focus-visible {
+  outline: 2px solid var(--brand-bright);
+  outline-offset: 3px;
+}
+
 .has-custom-cursor,
 .has-custom-cursor * {
   cursor: none !important;

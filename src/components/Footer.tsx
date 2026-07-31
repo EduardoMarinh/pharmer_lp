@@ -8,7 +8,7 @@ export function Footer() {
         <div>
           <p className="font-display text-lg font-bold text-[var(--brand)]">{site.brand}</p>
           <p className="mt-1 text-sm text-[var(--muted)]">
-            © {year} Pharmer. Distribuidora de OPMEs e correlatos cirúrgicos.
+            © {year} Pharmer. Distribuidora de OPMEs e materiais cirúrgicos.
           </p>
         </div>
         <div className="flex flex-wrap gap-4 text-sm">

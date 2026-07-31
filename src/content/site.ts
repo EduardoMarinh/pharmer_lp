@@ -20,7 +20,7 @@ export const site = {
     id: "quem-somos",
     title: "Quem Somos",
     paragraphs: [
-      "A PHARMER é uma distribuidora nacional de OPMEs e correlatos cirúrgicos, comprometida com a excelência, inovação e confiança no atendimento a médicos, clínicas e hospitais em todo o Brasil.",
+      "A PHARMER é uma distribuidora nacional de OPMEs e materiais cirúrgicos, comprometida com a excelência, inovação e confiança no atendimento a médicos, clínicas e hospitais em todo o Brasil.",
       "Nossa empresa se destaca pela qualidade dos produtos oferecidos e pela rapidez no atendimento, garantindo que profissionais da saúde tenham acesso aos melhores equipamentos e materiais para seus procedimentos.",
     ],
     commitment: "Compromisso com a saúde",
@@ -29,7 +29,7 @@ export const site = {
     id: "servicos",
     title: "Nossos Serviços",
     intro:
-      "Oferecemos soluções completas em OPMEs e correlatos cirúrgicos com excelência e confiabilidade",
+      "Oferecemos soluções completas em OPMEs e materiais cirúrgicos com excelência e confiabilidade",
     items: [
       {
         key: "ortho" as const,
@@ -45,7 +45,7 @@ export const site = {
       },
       {
         key: "surgical" as const,
-        title: "Correlatos Cirúrgicos",
+        title: "Materiais Cirúrgicos",
         description:
           "Instrumentais e materiais auxiliares para procedimentos cirúrgicos diversos",
         bullets: [
@@ -119,7 +119,7 @@ export const site = {
     id: "contato",
     title: "Entre em Contato",
     intro:
-      "Estamos prontos para atender suas necessidades em OPMEs e correlatos cirúrgicos",
+      "Estamos prontos para atender suas necessidades em OPMEs e materiais cirúrgicos",
     hours: {
       title: "Horário de Atendimento",
       weekdays: "Segunda à Sexta: 8h às 18h",

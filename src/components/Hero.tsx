@@ -55,8 +55,8 @@ export function Hero() {
               "-=0.45"
             )
             .from(
-              ".js-hero-cta",
-              { y: 20, autoAlpha: 0, duration: 0.55, stagger: 0.1 },
+              ".js-hero-ctas",
+              { y: 20, autoAlpha: 0, duration: 0.55 },
               "-=0.35"
             )
             .from(
@@ -171,19 +171,19 @@ export function Hero() {
           >
             {site.hero.subtitle}
           </p>
-          <div className="mt-7 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap">
+          <div className="js-hero-ctas mt-7 flex flex-col items-stretch gap-3 sm:mt-9 sm:flex-row sm:items-center sm:flex-wrap">
             <a
               href={wa}
               target="_blank"
               rel="noopener noreferrer"
-              className="js-hero-cta inline-flex min-h-12 w-full items-center justify-center rounded-lg px-6 text-sm font-semibold text-white shadow-lg transition-transform hover:scale-[1.02] sm:w-auto sm:px-7"
+              className="inline-flex h-12 w-full shrink-0 items-center justify-center rounded-lg px-6 text-sm font-semibold text-white shadow-lg transition-transform hover:scale-[1.02] sm:w-auto sm:px-7"
               style={{ background: "var(--whatsapp)" }}
             >
               {site.hero.ctaPrimary}
             </a>
             <a
               href="#quem-somos"
-              className="js-hero-cta inline-flex min-h-12 w-full items-center justify-center rounded-lg border-2 border-white bg-white px-6 text-sm font-semibold text-[var(--ink)] shadow-lg transition-colors hover:bg-white/90 sm:w-auto sm:px-7"
+              className="inline-flex h-12 w-full shrink-0 items-center justify-center box-border rounded-lg border-2 border-white bg-white px-6 text-sm font-semibold text-[var(--ink)] shadow-lg transition-colors hover:bg-white/90 sm:w-auto sm:px-7"
             >
               {site.hero.ctaSecondary}
             </a>
